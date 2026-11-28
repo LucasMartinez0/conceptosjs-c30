@@ -16,3 +16,13 @@ console.log("Año nuevo: " + year)
 // url = "hola mundo" X no se puede modificar una constante
 
 console.log ("URL: " + url)
+
+// tipos de datos: primitivos
+
+console.log( typeof(url) ) //string
+console.log( typeof(year) ) //number
+console.log( typeof(15.5) ) //number
+console.log( typeof(true) ) //boolean
+console.log( typeof(false) ) //boolean
+console.log( typeof(nombreUsuario) ) //undefined
+console.log( typeof(null) ) //null
